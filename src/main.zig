@@ -66,7 +66,7 @@ pub fn main(init: std.process.Init) !void {
         const optional_winner = checkForWin(table);
 
         if (optional_winner) |winner| {
-            const char = switch (winner) {
+            const char: u8 = switch (winner) {
                 .x => 'X',
                 .o => 'O',
             };
